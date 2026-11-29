@@ -1,0 +1,203 @@
+{
+  "generated": "22 Nov 2026, 15:21 UTC",
+  "validation": [
+    {
+      "key": "total_orders",
+      "label": "Total orders",
+      "sql": 5000.0,
+      "pandas": 5000,
+      "match": true
+    },
+    {
+      "key": "delivered_orders",
+      "label": "Delivered orders",
+      "sql": 3349.0,
+      "pandas": 3349,
+      "match": true
+    },
+    {
+      "key": "revenue",
+      "label": "Delivered revenue",
+      "sql": 56352086.7,
+      "pandas": 56352086.7,
+      "match": true
+    },
+    {
+      "key": "profit",
+      "label": "Delivered profit",
+      "sql": 22269298.99,
+      "pandas": 22269298.99,
+      "match": true
+    },
+    {
+      "key": "avg_order_value",
+      "label": "Average order value",
+      "sql": 16826.54,
+      "pandas": 16826.54,
+      "match": true
+    },
+    {
+      "key": "avg_rating",
+      "label": "Average rating",
+      "sql": 3.731,
+      "pandas": 3.731,
+      "match": true
+    }
+  ],
+  "quality": [
+    {
+      "label": "Rows \u00d7 columns loaded",
+      "value": "5,000 \u00d7 23",
+      "state": "pass"
+    },
+    {
+      "label": "Fully duplicated rows",
+      "value": "0",
+      "state": "pass"
+    },
+    {
+      "label": "Missing values (all columns)",
+      "value": "0",
+      "state": "pass"
+    },
+    {
+      "label": "Unique Order_IDs",
+      "value": "5,000 / 5,000",
+      "state": "pass"
+    },
+    {
+      "label": "Revenue = Sale_Price \u00d7 Quantity",
+      "value": "5,000 / 5,000 rows",
+      "state": "pass"
+    },
+    {
+      "label": "Profit = Revenue \u2212 COGS",
+      "value": "5,000 / 5,000 rows",
+      "state": "pass"
+    },
+    {
+      "label": "Sale price vs MRP discount",
+      "value": "max gap \u20b90.005",
+      "state": "pass"
+    },
+    {
+      "label": "Discount range",
+      "value": "2% \u2013 50%",
+      "state": "pass"
+    },
+    {
+      "label": "Rating range",
+      "value": "2.5 \u2013 5.0",
+      "state": "pass"
+    },
+    {
+      "label": "Profit margin range",
+      "value": "25.0% \u2013 55.0%",
+      "state": "pass"
+    },
+    {
+      "label": "Negative-profit orders",
+      "value": "0",
+      "state": "pass"
+    },
+    {
+      "label": "One category per product",
+      "value": "57 / 57 products",
+      "state": "pass"
+    },
+    {
+      "label": "Reused Customer IDs",
+      "value": "259 IDs \u00b7 names differ",
+      "state": "warn"
+    },
+    {
+      "label": "Ratings on failed orders",
+      "value": "Present \u00b7 excluded from delivery views",
+      "state": "warn"
+    }
+  ],
+  "segments": [
+    {
+      "key": "repeat",
+      "label": "Repeat Buyers",
+      "short": "Repeat",
+      "color": "#C8F135",
+      "description": "Highest lifetime value and the only genuinely loyal group. Small in number, outsized in value.",
+      "action": "Protect with a loyalty tier, early access and service recovery. Do not over-discount.",
+      "customers": 122,
+      "share_customers": 3.78,
+      "share_revenue": 8.84,
+      "avg_recency": 277.1,
+      "avg_frequency": 2.01,
+      "avg_monetary": 40816.64,
+      "revenue": 4979629.75
+    },
+    {
+      "key": "high_value",
+      "label": "High-Value One-Time",
+      "short": "High-value",
+      "color": "#8B7CFF",
+      "description": "Bought big, bought once, and have been quiet for more than a year. The largest revenue pool.",
+      "action": "Priority win-back: personalised category-led offers and a clear reason to return.",
+      "customers": 1204,
+      "share_customers": 37.32,
+      "share_revenue": 79.09,
+      "avg_recency": 457.6,
+      "avg_frequency": 1.0,
+      "avg_monetary": 37018.26,
+      "revenue": 44569984.71
+    },
+    {
+      "key": "recent",
+      "label": "Recent Buyers",
+      "short": "Recent",
+      "color": "#37E0C8",
+      "description": "Bought recently at a modest value. The best audience for a second-purchase nudge.",
+      "action": "Send a timed second-purchase offer within the next 30 days.",
+      "customers": 487,
+      "share_customers": 15.1,
+      "share_revenue": 8.26,
+      "avg_recency": 67.6,
+      "avg_frequency": 1.0,
+      "avg_monetary": 9553.16,
+      "revenue": 4652390.55
+    },
+    {
+      "key": "dormant",
+      "label": "Low-Value Dormant",
+      "short": "Dormant",
+      "color": "#FF8A66",
+      "description": "Long inactive and low spend. Revenue impact is small; keep campaigns low-cost.",
+      "action": "Low-cost reactivation only. Exclude from expensive paid campaigns.",
+      "customers": 1413,
+      "share_customers": 43.8,
+      "share_revenue": 3.82,
+      "avg_recency": 480.4,
+      "avg_frequency": 1.0,
+      "avg_monetary": 1521.64,
+      "revenue": 2150081.69
+    }
+  ],
+  "silhouette": [
+    {
+      "k": 2,
+      "score": 0.698
+    },
+    {
+      "k": 3,
+      "score": 0.368
+    },
+    {
+      "k": 4,
+      "score": 0.426
+    },
+    {
+      "k": 5,
+      "score": 0.361
+    },
+    {
+      "k": 6,
+      "score": 0.375
+    }
+  ]
+}
